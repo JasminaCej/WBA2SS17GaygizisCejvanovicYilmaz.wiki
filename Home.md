@@ -16,7 +16,7 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 1. Aufgabe 
 2. Expose
 3. Ressourcen / REST
-4. System
+4. Dienstgeber
 5. Use-Cases
 6. Dienstnutzer
 7. Ablauf / Vorgehensweise
