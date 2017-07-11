@@ -21,7 +21,8 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 [4. Dienstgeber](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/4.-Dienstgeber#ressourcen-modellierung-dienstgeber)
 
-5. Use-Cases
+[5. Use Cases](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/5.-Use-Cases#use-cases)
+
 6. Dienstnutzer
 7. Ablauf / Vorgehensweise
 8. Fazit
