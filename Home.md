@@ -11,10 +11,10 @@ Thema dieses Projektes ist es, eine mobile Anwendung auf eine Cocktail-Catering 
 Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführungen.
 
 
-### Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
-1. Aufgabe 
-2. Expose
+### 1. Aufgabe 
+### 2. Expose
 3. Ressourcen / REST
 4. Dienstgeber
 5. Use-Cases
