@@ -13,7 +13,7 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 ## Inhaltsverzeichnis
 
-### 1. Aufgabe 
+[1.Aufgabe](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/1.-Aufgabe#1aufgabe) 
 ### 2. Expose
 3. Ressourcen / REST
 4. Dienstgeber
