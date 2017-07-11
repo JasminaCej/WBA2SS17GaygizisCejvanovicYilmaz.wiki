@@ -17,7 +17,8 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 [2. Expose](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/2.-Expose#2expose)
 
-3. Ressourcen / REST
+[3. Ressourcen / REST](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/3.-Ressourcen---REST#ressourcen--rest)
+
 4. Dienstgeber
 5. Use-Cases
 6. Dienstnutzer
