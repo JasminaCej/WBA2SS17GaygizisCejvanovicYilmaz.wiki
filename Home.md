@@ -19,7 +19,8 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 [3. Ressourcen / REST](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/3.-Ressourcen---REST#ressourcen--rest)
 
-4. Dienstgeber
+[4. Dienstgeber](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/4.-Dienstgeber#ressourcen-modellierung-dienstgeber)
+
 5. Use-Cases
 6. Dienstnutzer
 7. Ablauf / Vorgehensweise
