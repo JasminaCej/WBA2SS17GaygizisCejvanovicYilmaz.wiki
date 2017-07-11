@@ -3,4 +3,4 @@ Dieser enthält die entsprechenden Ressourcen, deren Methoden und deren Semantik
 
 Ressourcen unseres Systems sind: Einkaufsliste, User/Nutzer, Zutat, Event und Cocktail.
 
-![](file:///Users/ZehraY/Desktop/REST.pdf)
+![](file:///Users/ZehraY/Desktop/Bildschirmfoto%202017-07-11%20um%2021.08.22.png)
