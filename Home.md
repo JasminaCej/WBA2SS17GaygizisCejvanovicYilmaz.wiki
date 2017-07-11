@@ -13,7 +13,7 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 ### Inhaltsverzeichnis
 
-1. Aufgabe
+1. Aufgabe 
 2. Expose
 3. Ressourcen / REST
 4. System
