@@ -23,7 +23,8 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 [5. Use Cases](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/5.-Use-Cases#use-cases)
 
-6. Dienstnutzer
+[6. Dienstnutzer](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/6.-Dienstnutzer#6-dienstnutzer)
+
 7. Ablauf / Vorgehensweise
 8. Fazit
 9. Arbeitsmatrix
