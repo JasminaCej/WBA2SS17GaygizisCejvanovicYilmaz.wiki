@@ -13,11 +13,13 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 ## Inhaltsverzeichnis
 
-[1. Aufgabe](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/1.-Aufgabe#1aufgabe) 
+[Aufgabe](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/1.-Aufgabe#1aufgabe) 
 
-[2. Expose](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/2.-Expose#2expose)
+[Expose](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/2.-Expose#2expose)
 
-[3. Ressourcen / REST](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/3.-Ressourcen---REST#ressourcen--rest)
+Proof of Concept
+
+[Ressourcen / REST](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/3.-Ressourcen---REST#ressourcen--rest)
 
 [4. Dienstgeber](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/4.-Dienstgeber#ressourcen-modellierung-dienstgeber)
 
