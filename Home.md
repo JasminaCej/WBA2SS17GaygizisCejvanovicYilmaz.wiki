@@ -17,15 +17,15 @@ Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführ
 
 [Expose](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/2.-Expose#2expose)
 
-Proof of Concept
+[Proof of Concept](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/Proof-of-Concept#proof-of-concept)
 
 [Ressourcen / REST](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/3.-Ressourcen---REST#ressourcen--rest)
 
-[4. Dienstgeber](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/4.-Dienstgeber#ressourcen-modellierung-dienstgeber)
+[Dienstgeber](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/4.-Dienstgeber#ressourcen-modellierung-dienstgeber)
 
-[5. Use Cases](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/5.-Use-Cases#use-cases)
+[Use Cases](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/5.-Use-Cases#use-cases)
 
-[6. Dienstnutzer](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/6.-Dienstnutzer#6-dienstnutzer)
+[Dienstnutzer](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/6.-Dienstnutzer#6-dienstnutzer)
 
 7. Ablauf / Vorgehensweise
 8. Fazit
