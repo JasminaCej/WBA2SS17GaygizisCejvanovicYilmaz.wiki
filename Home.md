@@ -10,6 +10,7 @@ Thema dieses Projektes ist es, eine mobile Anwendung auf eine Cocktail-Catering 
 
 Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführungen.
 
+Eine Ausarbeitung von Fatma Zehra Yilmaz, Emin Gaygisiz und Jasmina Cejvanovic.
 
 ## Inhaltsverzeichnis
 
