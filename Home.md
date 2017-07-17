@@ -30,6 +30,6 @@ Eine Ausarbeitung von Fatma Zehra Yilmaz, Emin Gaygisiz und Jasmina Cejvanovic.
 
 [Ablauf/Vorgehensweise](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/7.-Ablauf---Vorgehensweise#ablaufvorgehensweise)
 
-8. Fazit
+[Fazit](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/8.-Fazit#fazit)
 
 [Arbeitsmatrix](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/9.-Arbeitsmatrix#arbeitsmatrix)
