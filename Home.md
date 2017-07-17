@@ -28,7 +28,8 @@ Eine Ausarbeitung von Fatma Zehra Yilmaz, Emin Gaygisiz und Jasmina Cejvanovic.
 
 [Dienstnutzer](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/6.-Dienstnutzer#6-dienstnutzer)
 
-7. Ablauf / Vorgehensweise
+[Ablauf/Vorgehensweise](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/7.-Ablauf---Vorgehensweise#ablaufvorgehensweise)
+
 8. Fazit
 
 [Arbeitsmatrix](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/9.-Arbeitsmatrix#arbeitsmatrix)
