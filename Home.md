@@ -6,7 +6,7 @@ Welcome to the WBA2SS17GaygizisCejvanovicYilmaz wiki!
 
 Diese Dokumentation wird im Rahmen des Moduls "Web-basierte Anwendungen 2" entwickelt und stellt die praktische Umsetzung eines verteilten Systems dar. 
 
-Thema dieses Projektes ist es, eine mobile Anwendung auf eine Cocktail-Catering zu spezialisieren. Diese soll die Möglichkeit bieten, individuelle Cocktails auszuwählen und erstellen zu können. 
+Thema dieses Projektes ist es, eine Webanwendung auf eine Cocktail-Catering zu spezialisieren. Diese soll die Möglichkeit bieten, ein Verwaltungssystem im Bezug auf Cocktailbestellungen für Events zu nutzen.
 
 Genauere Erklärungen und Beschreibungen befinden sich in den folgenden Ausführungen.
 
