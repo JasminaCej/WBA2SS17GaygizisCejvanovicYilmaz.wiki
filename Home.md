@@ -28,7 +28,7 @@ Eine Ausarbeitung von Fatma Zehra Yilmaz, Emin Gaygisiz und Jasmina Cejvanovic.
 
 [Dienstnutzer](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/6.-Dienstnutzer#6-dienstnutzer)
 
-[Ablauf/Vorgehensweise](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/7.-Ablauf---Vorgehensweise#ablaufvorgehensweise)
+[Ablauf/Vorgehensweise/Umsetzung](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/7.-Ablauf-Vorgehensweise-Umsetzung#ablauf--vorgehensweise--umsetzung)
 
 [Fazit](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/8.-Fazit#fazit)
 
