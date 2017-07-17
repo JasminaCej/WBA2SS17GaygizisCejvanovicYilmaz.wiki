@@ -31,4 +31,4 @@ Eine Ausarbeitung von Fatma Zehra Yilmaz, Emin Gaygisiz und Jasmina Cejvanovic.
 7. Ablauf / Vorgehensweise
 8. Fazit
 
-[9. Arbeitsmatrix](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/9.-Arbeitsmatrix#arbeitsmatrix)
+[Arbeitsmatrix](https://github.com/JasminaCej/WBA2SS17GaygizisCejvanovicYilmaz/wiki/9.-Arbeitsmatrix#arbeitsmatrix)
